@@ -106,8 +106,8 @@
   }
   .app img { height: 30px; width: auto; display: block; filter: drop-shadow(0 1px 6px rgba(0,0,0,.5)); }
   .insta {
-    position: fixed; top: calc(54px + env(safe-area-inset-top)); z-index: 21;
-    right: var(--gutter);
+    position: fixed; top: calc(14px + env(safe-area-inset-top)); z-index: 21;
+    right: calc(var(--gutter) + 36px);
     display: block; padding: 4px; color: var(--fg); opacity: .7; transition: opacity .3s, transform .35s var(--ease);
   }
   .insta svg { width: 22px; height: 22px; display: block; filter: drop-shadow(0 1px 6px rgba(0,0,0,.5)); }
@@ -204,6 +204,9 @@
     .nav small, .nav .long { display: none; }
     .nav .short { display: inline; }
     .contact { font-size: 14px; }
+  }
+  @media (max-width: 480px) {
+    .head { justify-content: flex-start; }   /* Platz für Instagram + Tech Assistent oben rechts */
   }
   @media (prefers-reduced-motion: reduce) {
     .track, .slide > * { transition: none !important; }
