@@ -105,6 +105,12 @@
     display: block; padding: 4px; opacity: .7; transition: opacity .3s, transform .35s var(--ease);
   }
   .app img { height: 30px; width: auto; display: block; filter: drop-shadow(0 1px 6px rgba(0,0,0,.5)); }
+  .insta {
+    position: fixed; top: calc(54px + env(safe-area-inset-top)); z-index: 21;
+    right: var(--gutter);
+    display: block; padding: 4px; color: var(--fg); opacity: .7; transition: opacity .3s, transform .35s var(--ease);
+  }
+  .insta svg { width: 22px; height: 22px; display: block; filter: drop-shadow(0 1px 6px rgba(0,0,0,.5)); }
   .imp-link {
     position: fixed; right: var(--gutter); bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 20;
     font-size: 9px; letter-spacing: .06em; opacity: .28; padding: 2px; transition: opacity .3s;
@@ -187,6 +193,7 @@
     .nav button:hover { opacity: 1; transform: scale(1.08); }
     .contact a:hover { transform: scale(1.08); }
     .app:hover { opacity: 1; transform: scale(1.15); }
+    .insta:hover { opacity: 1; transform: scale(1.15); }
     .clients a:hover { transform: scale(1.06); }
     .studio-link:hover h2 { transform: scale(1.04); }
   }
@@ -224,6 +231,9 @@
 
 <a class="app" href="https://simeoncoester.github.io/Tech-Assistant-2.0/" target="_blank" rel="noopener" title="Tech Assistent" aria-label="Tech Assistent App öffnen">
   <img src="img/techassistent-logo.png" alt="Tech Assistent">
+</a>
+<a class="insta" href="https://www.instagram.com/s.coester.drums/" target="_blank" rel="noopener me" title="Instagram" aria-label="Simeon Cöster auf Instagram">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
 </a>
 <button class="imp-link" id="imp-open">Impressum</button>
 
